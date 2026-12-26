@@ -24,6 +24,30 @@ The search runs in C++17 and the board is in Python. Its move generation matches
 
 [Code](https://github.com/AmoghShukla06/ChessEngine) &nbsp;&nbsp; [Download and play](https://github.com/AmoghShukla06/ChessEngine/releases/latest)
 
+**Your move.** White to play, mate in one. Click the move you'd make.
+
+<p align="center"><img src="assets/puzzle.svg" width="420" alt="Chess puzzle. White: king g1, knight e5, pawns f2, g2, h2. Black: king h8, rook g8, queen b2, pawns g7, h7. White to move."></p>
+
+<details>
+<summary><b>Knight to g6, check</b></summary>
+<br>
+Not quite. The pawn on h7 takes your knight, and the attack is over. Try another.
+</details>
+
+<details>
+<summary><b>Knight to d3, attacking the queen</b></summary>
+<br>
+Tempting, but the queen just moves away. There's something much better.
+</details>
+
+<details>
+<summary><b>Knight to f7, check</b></summary>
+<br>
+<p align="center"><img src="assets/mate.svg" width="420" alt="The knight jumps from e5 to f7 and the black king falls. Checkmate."></p>
+
+Checkmate. The king is trapped by its own rook and pawns, and nothing can take the knight. It's called a smothered mate. Now <a href="https://github.com/AmoghShukla06/ChessEngine/releases/latest">try beating my engine</a>.
+</details>
+
 <br>
 
 <a href="https://github.com/AmoghShukla06/false-friends"><img src="assets/friends.svg" width="100%" alt="False Friends. Do two regexes really mean the same thing?"></a>
@@ -31,6 +55,26 @@ The search runs in C++17 and the board is in Python. Its move generation matches
 The same pattern can match different text in Python and JavaScript. False Friends either proves that both languages accept exactly the same strings, or shows you the shortest string where they disagree.
 
 [Code](https://github.com/AmoghShukla06/false-friends) &nbsp;&nbsp; [Try it live](https://amoghshukla06.github.io/false-friends/)
+
+**Quick quiz.** `٣` is the Arabic digit three. Does the regex `^\d$` match it?
+
+<details>
+<summary><b>Yes, in both languages</b></summary>
+<br>
+Half right. Python says yes, but JavaScript says no: there, <code>\d</code> only means 0 to 9.
+</details>
+
+<details>
+<summary><b>No, in neither</b></summary>
+<br>
+Half right. JavaScript says no, but Python says yes: for ordinary strings, <code>\d</code> matches digits from any script.
+</details>
+
+<details>
+<summary><b>Only in Python</b></summary>
+<br>
+Correct. Python's <code>\d</code> matches digits from any script, while JavaScript's only matches 0 to 9. They look the same, but they're false friends.
+</details>
 
 <br>
 
